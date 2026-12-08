@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Otros Análisis — AGRO SAP</title>
+<meta name="description" content="Otros análisis del sistema AGRO SAP — Análisis complementarios de precios agrícolas en Guatemala.">
+
+<!-- Estilos -->
+<link rel="stylesheet" href="css/styles.css">
+
+<style>
+  /* Estilos adicionales para la página de Otros Análisis */
+  .coming-soon-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 55vh;
+    gap: 28px;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .coming-soon-icon {
+    font-size: 72px;
+    line-height: 1;
+    filter: drop-shadow(0 0 24px rgba(62, 207, 142, 0.35));
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(-10px); }
+  }
+
+  .coming-soon-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: -1px;
+    line-height: 1.15;
+  }
+
+  .coming-soon-title span {
+    color: var(--green);
+  }
+
+  .coming-soon-desc {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 480px;
+    line-height: 1.7;
+  }
+
+  .coming-soon-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface2);
+    border: 1px dashed var(--border);
+    border-radius: 30px;
+    padding: 10px 22px;
+    font-size: 13px;
+    color: var(--amber);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  .coming-soon-badge::before {
+    content: '🚧';
+    font-size: 16px;
+  }
+
+  /* Tarjetas de contenido futuro */
+  .future-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    width: 100%;
+    max-width: 900px;
+    margin-top: 10px;
+  }
+
+  .future-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+    opacity: 0.6;
+    transition: opacity 0.25s ease, border-color 0.25s ease;
+  }
+
+  .future-card:hover {
+    opacity: 0.85;
+    border-color: var(--green);
+  }
+
+  .future-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 3px;
+    background: var(--green);
+    border-radius: 14px 14px 0 0;
+    opacity: 0.4;
+  }
+
+  .future-card-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .future-card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+
+  .future-card-desc {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .future-card-tag {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--amber);
+    background: rgba(251, 191, 36, 0.1);
+    border: 1px solid rgba(251, 191, 36, 0.2);
+    border-radius: 20px;
+    padding: 3px 10px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-brand">
+    <a href="index.html" class="btn-back-home" title="Regresar a la página principal">
+      ← Inicio
+    </a>
+    <img src="Logo.jpg" alt="AGRO SAP - Agro Sistema de Análisis de Precios" class="header-logo-img">
+    <div class="brand-text">
+      <h1>AGRO SAP</h1>
+      <p>AGRO SISTEMA DE ANALISIS DE PRECIOS</p>
+    </div>
+  </div>
+
+  <!-- Menú de navegación principal -->
+  <nav class="main-nav">
+    <a href="analisis-de-mercado.html" class="nav-link">📊 Análisis de Mercado</a>
+    <a href="otros-analisis.html" class="nav-link active">🔍 Otros Análisis</a>
+  </nav>
+
+  <div class="header-meta">
+    <div class="meta-pill">Sección: <span>Otros Análisis</span></div>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Sección principal -->
+  <div class="coming-soon-wrapper">
+
+    <div class="coming-soon-icon">🔍</div>
+
+    <h1 class="coming-soon-title">
+      Otros <span>Análisis</span>
+    </h1>
+
+    <p class="coming-soon-desc">
+      Esta sección está reservada para análisis complementarios del sistema AGRO SAP.
+      Próximamente se incorporarán herramientas y visualizaciones adicionales.
+    </p>
+
+    <div class="coming-soon-badge">
+      Contenido en desarrollo — Próximamente disponible
+    </div>
+
+    <!-- Tarjetas de módulos futuros -->
+    <div class="future-cards">
+      <div class="future-card">
+        <div class="future-card-icon">📈</div>
+        <div class="future-card-title">Análisis de Tendencias</div>
+        <div class="future-card-desc">
+          Proyecciones y tendencias de precios basadas en datos históricos del mercado agrícola.
+        </div>
+        <span class="future-card-tag">Próximamente</span>
+      </div>
+
+      <div class="future-card">
+        <div class="future-card-icon">🗺️</div>
+        <div class="future-card-title">Análisis por Región</div>
+        <div class="future-card-desc">
+          Comparativa de precios entre diferentes mercados y regiones de Guatemala.
+        </div>
+        <span class="future-card-tag">Próximamente</span>
+      </div>
+
+      <div class="future-card">
+        <div class="future-card-icon">📊</div>
+        <div class="future-card-title">Comparativa de Productos</div>
+        <div class="future-card-desc">
+          Herramienta para comparar la evolución de precios entre múltiples productos simultáneamente.
+        </div>
+        <span class="future-card-tag">Próximamente</span>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>AGRO SISTEMA DE ANALISIS DE PRECIOS · Guatemala · 2026</footer>
+
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AGRO SAP - Inicio y Declaración de Información</title>
+  <style>
+    @font-face {
+      font-family: 'Playfair Display';
+      src: url('fonts/playfair-display-v40-latin-700.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'DM Sans';
+      src: url('fonts/dm-sans-v17-latin-regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'DM Sans';
+      src: url('fonts/dm-sans-v17-latin-600.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #ffffff;
+      color: #1a202c;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+
+    .landing-container {
+      max-width: 900px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 36px;
+    }
+
+    /* Logo */
+    .logo-header {
+      text-align: center;
+    }
+
+    .logo-img {
+      max-width: 320px;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      transition: transform 0.3s ease;
+    }
+
+    .logo-img:hover {
+      transform: scale(1.02);
+    }
+
+    /* Card de Declaración de Información */
+    .declaration-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 32px 36px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .declaration-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #10b981, #059669);
+    }
+
+    .declaration-card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.6rem;
+      color: #0f172a;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .declaration-intro {
+      font-size: 0.98rem;
+      color: #334155;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    .declaration-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .declaration-item {
+      background: #f8fafc;
+      border-left: 4px solid #10b981;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.92rem;
+      color: #334155;
+    }
+
+    .declaration-item strong {
+      color: #0f172a;
+      display: block;
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    .declaration-disclaimer {
+      background: #f1f5f9;
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-size: 0.85rem;
+      color: #64748b;
+      font-style: italic;
+      border: 1px dashed #cbd5e1;
+    }
+
+    /* Botones de Entrada */
+    .action-section {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      margin-top: 8px;
+    }
+
+    .btn-enter {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background-color: #ffffff;
+      border: 2px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 12px 28px;
+      text-decoration: none;
+      color: #0f172a;
+      font-weight: 600;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      transition: all 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn-enter:hover {
+      transform: translateY(-3px);
+      border-color: #10b981;
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.2);
+      color: #059669;
+    }
+
+    .btn-enter-img {
+      height: 42px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .btn-enter-icon {
+      height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="landing-container">
+    <!-- Logotipo -->
+    <header class="logo-header">
+      <img src="Logo.jpg" alt="AGRO SAP Logo" class="logo-img">
+    </header>
+
+    <!-- Información de Declaración -->
+    <article class="declaration-card">
+      <h2>📋 Declaración de Información</h2>
+      <p class="declaration-intro">
+        Este sistema presenta el comportamiento histórico de los precios de productos agrícolas en distintos mercados de
+        Guatemala, con el propósito de brindar información de referencia a productores, comerciantes, organizaciones y
+        público interesado en el sector agrícola.
+      </p>
+
+      <div class="declaration-list">
+        <div class="declaration-item">
+          <strong>1. Precios de referencia</strong>
+          Los precios mostrados en este monitor son de carácter referencial y no reflejan al 100% el comportamiento real
+          de los mercados nacionales. Los precios pueden variar según la región, el punto de venta y las condiciones
+          particulares de cada mercado.
+        </div>
+
+        <div class="declaration-item">
+          <strong>2. Registro histórico</strong>
+          La información presentada constituye un registro histórico de precios, útil principalmente para observar la
+          variabilidad y las tendencias de un producto a lo largo de un periodo de tiempo, más que para determinar un
+          precio exacto en un momento específico.
+        </div>
+
+        <div class="declaration-item">
+          <strong>3. Punto de partida, no conclusión</strong>
+          Los datos aquí presentados deben tomarse como una referencia inicial para el análisis, y no como una fuente
+          definitiva para la toma de decisiones. Se recomienda complementar esta información con la verificación directa
+          en el mercado de interés antes de tomar decisiones de compra, venta o inversión.
+        </div>
+
+        <div class="declaration-item">
+          <strong>4. Sistema libre</strong>
+          Este es un sistema que brinda información totalmente gratuita y no se hace ningún tipo de cobro.
+        </div>
+      </div>
+
+      <div class="declaration-disclaimer">
+        Los datos utilizados en este monitor son recopilados y proporcionados por un tercero especializado en el
+        levantamiento de información de mercado. Este sistema no participa en la recolección de los datos en campo y no
+        garantiza la exactitud absoluta de los mismos, por lo que no se asume responsabilidad por decisiones tomadas con
+        base exclusivamente en la información aquí presentada.
+      </div>
+    </article>
+
+    <!-- Botones de navegación -->
+    <div class="action-section">
+      <a href="analisis-de-mercado.html" class="btn-enter">
+        <img src="Análisis.jpg" alt="Icono Análisis" class="btn-enter-img">
+        <span>Ingresar a la Aplicación</span>
+      </a>
+      <a href="otros-analisis.html" class="btn-enter">
+        <span class="btn-enter-icon" aria-hidden="true">🔍</span>
+        <span>Otros Análisis</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    AGRO SISTEMA DE ANÁLISIS DE PRECIOS · Guatemala 2026
+  </footer>
+
+</body>
+
+</html>

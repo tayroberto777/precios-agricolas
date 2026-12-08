@@ -1,0 +1,13 @@
+Este sistema presenta el comportamiento histórico de los precios de productos agrícolas en distintos en mercado de Guatemala, con el propósito de brindar información de referencia a productores, comerciantes, organizaciones y público interesado en el sector agrícola.
+
+Es importante tener en cuenta lo siguiente antes de interpretar los datos:
+
+1. Precios de referencia. Los precios mostrados en este monitor son de carácter referencial y no reflejan al 100% el comportamiento real de los mercados nacionales. Los precios pueden variar según la región, el punto de venta y las condiciones particulares de cada mercado.
+
+2.Registro histórico. La información presentada constituye un registro histórico de precios, útil principalmente para observar la variabilidad y las tendencias de un producto a lo largo de un periodo de tiempo, más que para determinar un precio exacto en un momento específico.
+
+3.Punto de partida, no conclusión. Los datos aquí presentados deben tomarse como una referencia inicial para el análisis, y no como una fuente definitiva para la toma de decisiones. Se recomienda complementar esta información con la verificación directa en el mercado de interés antes de tomar decisiones de compra, venta o inversión.
+
+4. Sistema libre. Este es un sistema que brinda información totalmente gratuita y no se hace ningún tipo de cobro.
+
+Los datos utilizados en este monitor son recopilados y proporcionados por un tercero especializado en el levantamiento de información de mercado. Este sistema no participa en la recolección de los datos en campo y no garantiza la exactitud absoluta de los mismos, por lo que no se asume responsabilidad por decisiones tomadas con base exclusivamente en la información aquí presentada

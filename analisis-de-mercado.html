@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monitor de Precios Agrícolas</title>
+
+<!-- Estilos -->
+<link rel="stylesheet" href="css/styles.css">
+
+<!-- Librerías locales -->
+<script src="libs/chart.umd.min.js"></script>
+<script src="libs/hammer.min.js"></script>
+<script src="libs/chartjs-plugin-zoom.min.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="header-brand">
+    <a href="index.html" class="btn-back-home" title="Regresar a la página principal">
+      ← Inicio
+    </a>
+    <div class="logo-mark">🌿</div>
+    <div class="brand-text">
+      <h1>Monitor de Precios Agrícolas</h1>
+      <p>Precios de referencia · Guatemala</p>
+    </div>
+  </div>
+
+  <!-- Menú de navegación principal -->
+  <nav class="main-nav">
+    <a href="analisis-de-mercado.html" class="nav-link active">📊 Análisis de Mercado</a>
+    <a href="otros-analisis.html" class="nav-link">🔍 Otros Análisis</a>
+  </nav>
+
+  <div class="header-meta">
+    <div class="meta-pill">Período: <span id="periodoHeader">Cargando...</span></div>
+    <div class="meta-pill">Productos: <span id="productosHeader">—</span></div>
+    <div class="meta-pill">Registros: <span id="totalRegistros">—</span></div>
+    <div class="meta-pill" id="ultimaActualizacion">Cargando...</div>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- KPIs -->
+  <div class="kpi-row" id="kpiRow"></div>
+
+  <!-- CHART SECTION -->
+  <div class="section-header">
+    <div class="section-title">Evolución de <span>Precios</span></div>
+  </div>
+
+  <!-- Category tabs -->
+  <div class="cat-tabs" id="catTabs"></div>
+
+  <!-- Product buttons -->
+  <div class="product-grid" id="productGrid"></div>
+
+  <!-- Main chart -->
+  <div class="chart-wrapper">
+    <div class="chart-controls">
+      <div class="chart-title-area">
+        <h3 id="chartTitle">Seleccione un producto</h3>
+        <p id="chartSub"></p>
+      </div>
+      <div class="view-btns">
+        <button class="view-btn active" id="btn4w" onclick="setVista('4semanas')">4 Semanas</button>
+        <button class="view-btn" id="btnSem" onclick="setVista('semanal')">Semanal</button>
+        <button class="view-btn" id="btnAnual" onclick="setVista('anual')">Anual</button>
+        <button class="view-btn" id="btnReset" onclick="resetZoom()" style="display:none;border-color:var(--amber);color:var(--amber)">↺ Reset zoom</button>
+      </div>
+    </div>
+    <div id="zoomHint" style="display:none;font-size:11px;color:var(--muted);margin-bottom:10px;">
+      🖱 Rueda del mouse para hacer zoom · Clic y arrastrar para desplazarse · <strong style="color:var(--amber)">↺ Reset zoom</strong> para volver al año completo
+    </div>
+    <canvas id="mainChart"></canvas>
+  </div>
+
+  <!-- Stats cards -->
+  <div class="section-header">
+    <div class="section-title">Resumen <span>Estadístico</span></div>
+  </div>
+  <div class="stats-grid" id="statsGrid"></div>
+
+</div>
+
+<!-- Loading overlay -->
+<div id="loadingOverlay" style="
+  display:flex; position:fixed; inset:0; z-index:999;
+  background:rgba(13,17,23,0.92); flex-direction:column;
+  align-items:center; justify-content:center; gap:16px;">
+  <div style="width:48px;height:48px;border:3px solid #2d3748;border-top-color:#3ecf8e;
+    border-radius:50%;animation:spin 0.8s linear infinite;"></div>
+  <p id="loadingMsg" style="color:#e2e8f0;font-size:14px;font-family:'DM Sans',sans-serif;">Cargando datos desde Google Sheets...</p>
+  <p id="loadingDetail" style="color:#718096;font-size:12px;font-family:'DM Sans',sans-serif;margin-top:-8px;"></p>
+</div>
+<div id="errorMsg" style="display:none;background:#f87171;color:#000;padding:16px 24px;
+  border-radius:8px;margin:20px 40px;font-family:'DM Sans',sans-serif;font-size:13px;"></div>
+
+<footer>Monitor de Precios Agrícolas · Guatemala · 2026</footer>
+
+<!-- Módulos JavaScript (orden de carga importa) -->
+<script src="js/config.js"></script>
+<script src="js/csv-parser.js"></script>
+<script src="js/helpers.js"></script>
+<script src="js/kpi.js"></script>
+<script src="js/categories.js"></script>
+<script src="js/time-views.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/stats-grid.js"></script>
+<script src="js/data-loader.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
